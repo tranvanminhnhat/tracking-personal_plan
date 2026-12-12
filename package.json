@@ -1,0 +1,10 @@
+{
+  "name": "life-tracker-25-5",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": { "dev": "vite --host 0.0.0.0", "build": "tsc -b && vite build", "typecheck": "tsc -b", "test": "vitest run --exclude e2e/**", "lint": "eslint ." },
+  "dependencies": { "@emotion/react": "11.14.0", "@emotion/styled": "11.14.0", "@mui/icons-material": "7.3.6", "@mui/material": "7.3.6", "@supabase/supabase-js": "2.89.0", "react": "19.2.3", "react-dom": "19.2.3" },
+  "devDependencies": { "@playwright/test": "1.57.0", "@types/react": "19.2.7", "@types/react-dom": "19.2.3", "@vitejs/plugin-react": "5.1.2", "eslint": "9.39.1", "typescript": "5.9.3", "vite": "7.2.2", "vitest": "4.0.15" }
+}
+
